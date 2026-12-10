@@ -19,7 +19,11 @@
   Dividers by Mieluno on Tumblr 
  
                                           
-                                          
+   <img width="100" height="54" alt="stamp1" src="https://github.com/user-attachments/assets/40ca4ec8-cf8a-4f39-9014-6e3652af74ac" />
+ <img width="101" height="57" alt="stamp2" src="https://github.com/user-attachments/assets/61906726-a11b-4694-af8b-d226ba96d3cc" />
+<img width="100" height="57" alt="stamp3" src="https://github.com/user-attachments/assets/216d4213-46a1-46fd-8d51-8c50566cda31" />
+                                      
+ 
                                                  READ ME IS HEAVILY RECOMMENDED TO VIEW ON PC !
 <!--
 **rrrralsei/rrrralsei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
