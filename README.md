@@ -26,7 +26,7 @@
 <img width="100" height="56" alt="stamp6" src="https://github.com/user-attachments/assets/b927f4e5-ecc4-4646-aabc-f55c4dfc6078" />
 <img width="100" height="56" alt="stamp7" src="https://github.com/user-attachments/assets/782e5eca-8fe2-4bef-be5f-b329d80d375c" />
  <img width="100" height="56" alt="stamp8" src="https://github.com/user-attachments/assets/500bb430-96ca-48f1-886f-d8d48892174b" />
-<img width="139" height="79" alt="stamp9" src="https://github.com/user-attachments/assets/6edca0e8-03ff-47e9-88bc-bf43c0e5a487" />
+<img width="100" height="59" alt="stamp9" src="https://github.com/user-attachments/assets/6edca0e8-03ff-47e9-88bc-bf43c0e5a487" />
 <img width="100" height="13" alt="stamp5" src="https://github.com/user-attachments/assets/e4eb4e1f-1333-4e02-9834-523441ec40e9" />
                                      
  
